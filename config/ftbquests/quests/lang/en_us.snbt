@@ -142,9 +142,11 @@
 	]
 	quest.47E2D16AC726ED4E.title: "Botany Pots"
 	quest.4BC3936E131B5D42.quest_desc: [
-		"&2Field Guide&r adds an extra use to &6Spyglasses&r,"
+		"&2Field Guide&r adds an extra use to the &6Spyglass&r,"
 		""
 		"You can now zoom in and discover lore pieces on plants, animals and monsters."
+		""
+		"You can craft a &aLens&r to see what's undiscovered around you."
 	]
 	quest.4BC3936E131B5D42.title: "&2Field Guide&r"
 	quest.4C194BA068DC71C6.quest_desc: [
