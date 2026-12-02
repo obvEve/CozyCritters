@@ -7,7 +7,7 @@
 	chapter.331B48AE3019B748.title: "The End"
 	chapter.4E56DB4B00D079B1.title: "Onboarding"
 	chapter.62EBED2D6E5900D3.title: "The Nether"
-	chapter.6A4326AB92D60E28.title: "Create"
+	chapter.6A4326AB92D60E28.title: "Create's Creation"
 	chapter.7174B12700ADF0AA.title: "Dev"
 	chapter.777538A18EF1A230.title: "Building Tips"
 	chapter.7EEA42A8AE04FFFE.title: "The Overworld"
@@ -16,8 +16,12 @@
 	file.0000000000000001.title: "Cozy Critters"
 	image.01F8AAA7B928983B.title: "Bug Reporting"
 	image.7A5C87188CF55151.title: "Discord"
+	quest.015E3B8F244EFC87.quest_desc: ["Acts as a base to use machines on instead of the ground."]
+	quest.015E3B8F244EFC87.title: "No more ground items"
 	quest.0241AD5A93EDC04B.quest_desc: ["The &6Encased Fan&r can be used for a variety of things, such as &cBulk Smelting&r, &cColoring&r and much more!"]
 	quest.03E7ADFD5F6A5F88.title: "Framed Blocks"
+	quest.07250939B79BCFFC.quest_desc: ["Absolutely the cheapest and one of the best ways of getting power outside of Steam Engines. Rotation will turn with the way water is flowing against it, any side, any amount of water, also just use large water wheels instead of small, double the power."]
+	quest.07250939B79BCFFC.title: "500 Water Wheels"
 	quest.085A6BBBE3E35F98.quest_desc: [
 		"Welcome to &bCozy Critters&r."
 		""
@@ -40,6 +44,12 @@
 		"You can also right-click to harvest!"
 	]
 	quest.0AEA5CA57AF6ECAB.title: "Farming Life Begins"
+	quest.0C67F62F22B39061.quest_desc: [
+		"Under this section is how you will automate EVERYTHING. If it can be crafted, it can be made using a system of factory gauges, packages, frogs, and chain conveyers."
+		""
+		"Note that this is both later-ish game things, along with setting up a basic storage system being early game that you should do quite early on."
+	]
+	quest.0C67F62F22B39061.title: "Post Production"
 	quest.0E2AE23521A8364E.quest_desc: ["It's not Minecraft without chopping down your first tree!"]
 	quest.0E2AE23521A8364E.title: "Gather Wood"
 	quest.0EB62FAFB509BAFD.quest_desc: [
@@ -57,6 +67,8 @@
 	]
 	quest.10F93CDCE1BB028F.title: "Create: Generators"
 	quest.11CD9B18235D1D02.title: "Macaw's Furniture"
+	quest.11DB1339156EC908.quest_desc: ["Great for needing to turn power in a hitch, also for switching the direction of rotation, the oppisite side that you input from rotates backwards, simple enough to just throw in in place of a shaft if you need to switch directions."]
+	quest.11DB1339156EC908.title: "It works in too many ways"
 	quest.13473D175768CEB7.title: "Macaw's Stairs and Balconies"
 	quest.16432248CA60070F.quest_desc: [
 		"Well, you've made the portal.. Now you gotta go through."
@@ -64,6 +76,8 @@
 		"&eThe Ather&r has a bunch of advancements to help guide you through it, you can view them with the \"L\" keybind."
 	]
 	quest.16432248CA60070F.title: "Visit The Aether"
+	quest.17A21221DD547C50.quest_desc: ["Something I get instantly when able due to its use of only needing 1 andesite and nugget to get alloy, HUGE upgrade trust me."]
+	quest.17A21221DD547C50.title: "Its Mixin Time"
 	quest.19538075FDF866CE.title: "Macaw's Windows"
 	quest.1956BA33D413F3EB.quest_desc: ["&lSophisticated Storage&r has a lot of upgraded versions of the vanilla Chests, Barrels and Shulkers."]
 	quest.1956BA33D413F3EB.title: "Sophisticated Storage"
@@ -73,14 +87,19 @@
 		"With these, you can choose limited-time bounties to collect and receive a reward."
 	]
 	quest.214D1B15430ADCA2.title: "Macaw's Doors"
+	quest.21A980EEA35FF0C7.quest_desc: ["Only real way of moving fluids around, pumps need power, the faster they are the more and farther they pump, usually I recommend spacing pumps every 16 blocks."]
+	quest.21A980EEA35FF0C7.title: "General Fluid Dynamics"
+	quest.2460A5AD3E195333.quest_desc: ["Materials for your first craft. Andesite alloy. Will be one of your most used resources. I'd recommend making a Mixer ASAP to double your output   "]
+	quest.2460A5AD3E195333.title: "First of many"
 	quest.2994B815B659FA44.title: "Buzzier Bees"
 	quest.2A2FCF2BE230485E.title: "Macaw's Trapdoors"
-	quest.2DB282B54FC3E837.quest_desc: [
-		"Andesite Alloy is a primary crafting ingredient in &6Create,&r and the main reason you needed that andesite in the first place."
+	quest.2AFA1E62C9F30CCD.quest_desc: ["The Age where you do most things, lots of useful things, high output funnels and chutes, that also can be filtered! Steam engines, smart items, etc etc."]
+	quest.2AFA1E62C9F30CCD.title: "Brass Age!"
+	quest.2E0988955DF29048.quest_desc: [
+		"&6Rechiseled&r and &6Chipped&r allow you to change a lot of blocks into some new variants using the &6Chisel&rs."
 		""
-		"You can make it with just 2 andesite and either 2 Iron Nuggets or 2 Zinc Nuggets. In the future you'll only need 1 of each!"
+		"Due to an addon, the Rechiseled Chisel can be used for Chipped too!"
 	]
-	quest.2E0988955DF29048.quest_desc: ["&6Rechiseled&r and &6Chipped&r allow you to change a lot of blocks into some new variants using the &6Chisel&rs."]
 	quest.2E0988955DF29048.title: "Chisels"
 	quest.2E714AA39B073EA3.quest_desc: [
 		"The &cArtifacts&r mod adds a lot of new items you can discover while looting."
@@ -88,7 +107,6 @@
 		"The &7Everlasting Beef/Eternal Steak&r have been disabled to encourage the farming aspect of the pack more."
 	]
 	quest.2FC3080B46F3B40D.title: "Macaw's Lights"
-	quest.309700392D2E85D4.title: "Macaw's Paths"
 	quest.319BB08C3FA0C59E.quest_desc: [
 		"&aSerene Seasons&r adds... you guessed it: seasons."
 		""
@@ -115,12 +133,29 @@
 		"- &b/tpa&r"
 	]
 	quest.377909E947774274.title: "Commands"
+	quest.3947016999FDE165.quest_desc: ["Ahh the mill. Good in my eyes for early game Iron farm, also great if you like eating bread, turn that wheat into flour, then you can wash it in the fan, then blast it with a campfire for early good food."]
+	quest.3947016999FDE165.title: "Millerson"
 	quest.39C3729722D0E468.quest_desc: [
-		"With your new tools you can use &aFTB Ultimine&r (Defaulted to your GRAVE key, usually between Esc and Tab) to mine up to 16 blocks."
+		"With your new tools you can use &lFTB-Ultimine&r (Defaulted to your GRAVE key, usually between Esc and Tab) to mine up to 16 blocks."
 		""
-		"This also includes tilling dirt or even harvesting crops!"
+		"This also includes till-ing dirt, or even harvesting crops!"
 	]
 	quest.39C3729722D0E468.title: "The Stone Age"
+	quest.3BFF542854899B76.quest_desc: ["The easist solution is often the best, using shafts for your many rotation needs is easily the cheapest and most efficent way of doing just that."]
+	quest.3BFF542854899B76.title: "Your Cheapest Mover"
+	quest.3F2CE2876E54EAEA.quest_desc: [
+		"I'll work on having this be less... ugly for macaws in the future."
+		""
+		"Right now, I'm sort of unsure how I wanna proceed with that."
+	]
+	quest.3F2CE2876E54EAEA.title: "Macaw's Is Split Too Much"
+	quest.3FA93FE8174EFD27.quest_desc: [
+		"Belts are one of the best things for moving power, items, or, YOU!!!"
+		"Their easy enough to get, just kelp, make a kelp farm please. It doesnt have to be much yet, just make an 8x8 cube or smth in a river or ocean near you but you will need alot."
+	]
+	quest.3FA93FE8174EFD27.title: "Belt spam go brrrrr"
+	quest.3FF3A5B0FF7D9F3A.quest_desc: ["The easy way of upping the speed of your contrapions. Just keep adding a large to small gear ratio until you reach your desired speed. (note faster speeds means more stress units used) The cleanest way to do it is place a large cog, then small in one of the corners, then a large cog on it, and finally right click the casings on the large cogs, then repeat "]
+	quest.3FF3A5B0FF7D9F3A.title: "Cheap yet simple"
 	quest.41CE401FDD2474F7.quest_desc: [""]
 	quest.41CE401FDD2474F7.title: "Handcrafted"
 	quest.43BBB968CCBEA52F.quest_desc: [
@@ -136,19 +171,11 @@
 		""
 		"The base version requires you to manually harvest."
 		""
-		"The hopper version allows automatic harvesting."
+		"The hopper version allows automatic harvesting. Using an &aefficiency&r hoe here will shorten the grow time."
 		""
 		"Andd the waxed version will simply show the crop in its fully grown state, without being farmable."
 	]
 	quest.47E2D16AC726ED4E.title: "Botany Pots"
-	quest.4BC3936E131B5D42.quest_desc: [
-		"&2Field Guide&r adds an extra use to the &6Spyglass&r,"
-		""
-		"You can now zoom in and discover lore pieces on plants, animals and monsters."
-		""
-		"You can craft a &aLens&r to see what's undiscovered around you."
-	]
-	quest.4BC3936E131B5D42.title: "&2Field Guide&r"
 	quest.4C194BA068DC71C6.quest_desc: [
 		"&lThis is purely for the Beta while things get sorted into their normal spots.&r"
 		""
@@ -157,14 +184,6 @@
 	quest.4C956F8F630A8BDA.quest_desc: ["Large-mass storage of specific items"]
 	quest.4C956F8F630A8BDA.title: "Functional Storage"
 	quest.52F50AAC2896AAE5.quest_desc: ["The &6Feeding Trough&r can be used to have animals feed themselves, and eventually breeding."]
-	quest.53871935A5E9783D.quest_desc: [
-		"Get your trusty &6Wrench&r and &6Goggles&r!"
-		""
-		"The &6Wrench&r can be used to pick-up &6Create&r blocks or to change the state (and even rotation!) of &6Create&r related things."
-		""
-		"The &6Engineer's Goggles&r when equipped will show you useful information about your &6Create&r machines"
-	]
-	quest.53871935A5E9783D.title: "Engineer's Degree"
 	quest.54E2D9A3CF954AA1.quest_desc: ["Although not from Macaw's, you have the ability to jump directly over your fences."]
 	quest.54E2D9A3CF954AA1.title: "Macaw's Fences and Walls"
 	quest.55A8E33B059F2849.title: "Fairy Lights"
@@ -174,32 +193,27 @@
 		"{image:cozycritters:textures/quests/aether/aether_portal.png width:100 height:100 align:center click_action:none:}"
 	]
 	quest.56E0655BE9A97C2C.title: "Preparations for The Aether"
-	quest.5EDA559F51E519F5.quest_desc: [
-		"You'll want to convert some &#B36E03Logs&r into Andesite Casings. You can do this by stripping some logs and right-clicking them with your Andesite Alloy."
-		""
-		"This will be used for making your machines."
-	]
-	quest.617AB58B5946F488.quest_desc: [
-		"You've probably heard of &6Create&r by now, with how popular its been for the past few years."
-		""
-		"It's a controversial, possibly even over-saturated mod... and yes it's in this pack too. "
-		""
-		"It's primarily in the pack due to how stunning the visuals are... especially the moving parts. Did I mention the Elevators?"
-		""
-		"{@pagebreak}"
-		"Anyway, with all that being said... Get yourself lots of andesite to begin your &6Create&r journey."
-	]
+	quest.57E795C5EC57A113.quest_desc: ["Such a simple thing used in so many things, go ahead and press 4 gold and some iron now, you'll need it."]
+	quest.57E795C5EC57A113.title: "Your first toy"
+	quest.59AA1C7A48BDF558.quest_desc: ["Very simple thing, right click any stripped log with andesite alloy you just made and boom. Used in much basic crafting, along with being able to encase a large amount of things, such as belts, gears, and shafts."]
+	quest.59AA1C7A48BDF558.title: "Starter of Toys"
+	quest.5D38D9E0946A48C7.quest_desc: ["This chapter of your journey is made by your local engineer Vii! I will give you a base rundown of materials, machines, automation and storage. All early and late game."]
 	quest.638FA04380A74215.title: "Macaw's Bridges"
+	quest.64E70A8C65AE7D28.quest_desc: ["Copper has everything to do with fluids, including infinite fluids and even the esteemed steam engine, something you SHOULD get eventually."]
+	quest.64E70A8C65AE7D28.title: "Copper Age!"
 	quest.66BF0D0861A0295A.quest_desc: ["When exploring, a &bSleeping Bag&r is a must. With these, you'll be able to bring a bed with you that doesn't reset your spawnpoint."]
 	quest.66F89189FDD2E676.quest_desc: ["Take photos with the camera, and save them in your album! Can even be placed down."]
-	quest.69237D1E88EC307D.quest_desc: ["You're gonna want to smell all those metals you find."]
+	quest.67E250155F7224CA.quest_desc: ["Simple, Useful, Bulk Storage. With tom's simple storage you can just build a single vault for now for most of your storage needs, again do NOT just hook multiple vaults together with tom's it will lag, I'll show you true create post production later down the line."]
+	quest.67E250155F7224CA.title: "Storage"
+	quest.69237D1E88EC307D.quest_desc: ["You're gonna want to smelt all those metals you find."]
+	quest.696EF010B599848A.quest_desc: ["When used with, water, campfire, lava, or soul fire/soul campfire, it can bulk make items with the recipes shown in emi. Basics being, lava for ore/blocks, campfire for food, and water/soul for specialised crafting."]
+	quest.696EF010B599848A.title: "The Great Fanning"
 	quest.6CCF2F8D9A1FE585.quest_desc: [
 		"&6Spice of Life&r rewards you with hearts when you eat a variety of foods. "
 		"This goes up to &c+10 hearts&r at 50 foods eaten."
 		""
 		"The &6Food Book&r lets you see all the foods and whether you've eaten them so far."
 	]
-	quest.6F05A31674428444.title: "Macaw's Holidays"
 	quest.7019328FE555F310.quest_desc: [
 		"Ever wanted Boobs? No? Oh well."
 		""
@@ -207,14 +221,16 @@
 	]
 	quest.73A8EDC909FAC340.quest_desc: ["Allows you to use more paintings and even custom ones!"]
 	quest.73A8EDC909FAC340.title: "Immersive Paintings"
-	quest.73CC61A9F5298076.quest_desc: [""]
 	quest.73CC61A9F5298076.title: "The Metal Age"
+	quest.764B4ED0AD1BD85D.quest_desc: ["Your basic kit that you will use from now until you eventually quit this modpack. With a free dye for your toolbox as you wish!"]
+	quest.764B4ED0AD1BD85D.title: "Basic Kit"
 	quest.76A814D87B2343D5.quest_desc: [
 		"Tom's Simple Storage "
 		"Using the &lInventory Connector&r connected to your storages (eg Chests!) and a &lStorage Terminal&r to access it."
 		"{@pagebreak}"
 		"[ \"You can use \", { \"text\": \"this video\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://youtu.be/nW5ElcWiC3c\" } }, \" as a guide\" ]"
 	]
+	quest.76A814D87B2343D5.quest_subtitle: "(Vii's Note, useful when used on a single large vault do NOT chain them will be very laggy due to tom's way for looking at storage systems)"
 	quest.76A814D87B2343D5.title: "Tom's Simple Storage"
 	quest.78903B6854068FFE.quest_desc: [
 		"Above your inventory, you can access &aFTB Teams&r. "
@@ -222,21 +238,25 @@
 		"With this, you can claim chunks as yours, chunk load and even share that with other team members."
 	]
 	quest.78903B6854068FFE.title: "FTB Teams"
+	quest.7AE43B2CAC653EDF.quest_desc: ["Useful for buffering systems and general fluid storage."]
+	quest.7AE43B2CAC653EDF.title: "Simple Fluid Storage"
 	quest.7B61B6507F820511.quest_desc: [
 		"Ever needed more storage on your player? Well need no more!"
 		""
 		"With &lSophisticated Backpacks&r you can have an upgradable backpack that you can also wear in your curios slot."
 	]
 	quest.7B61B6507F820511.title: "Sophisticated Backpacks"
+	quest.7D6F59D145BFF1AD.quest_desc: ["Useful for all your drilling needs, good for minecart contrapions later on."]
+	quest.7D6F59D145BFF1AD.title: "Driller"
 	reward_table.233B1C8938F49FE0.title: "Food Rewards"
-	reward_table.5C7239C29628CDF0.title: "Common"
+	reward_table.5A8C11C50F549B11.title: "Dyes"
+	reward_table.5C7239C29628CDF0.title: "common"
 	task.01EF311871109110.title: "Any #cozycritters:macawtrapdoors"
 	task.0978B849BE1F2970.title: "Any #cozycritters:macawdoors"
 	task.125C8180D4841584.title: "4"
 	task.186CB9435D913C01.title: "Any #cozycritters:macawlights"
 	task.1A0F581767FC8EB1.title: "Any #functionalstorage:fluid_drawer"
 	task.20A0EBACD46F6A4C.title: "Artifacts"
-	task.250B72CF37117E87.title: "Any #cozycritters:macawholidays"
 	task.2B08760707D36F0B.title: "Any #constructionstick:construction_sticks"
 	task.34E22E1F95F6B475.title: "Any #c:cobblestones"
 	task.37803294B8BC0BC1.title: "Any #minecraft:hoes"
@@ -248,14 +268,17 @@
 	task.46AC22F0BB792DEF.title: "Visit The End "
 	task.54534A78BCD644FF.title: "Any #constructionstick:construction_sticks"
 	task.5539500BC4598D4E.title: "Any #cozycritters:macawstairs"
+	task.58D966C1F8A01752.title: "I Understand"
 	task.5BD6A5F28BF183A3.title: "Any #cozycritters:macawbridges"
 	task.5DAA2BC9DA07C36D.title: "Any #cozycritters:macawwindows"
 	task.63D2F16CEFBC4DA3.title: "Any #cozycritters:macawfurnitures"
+	task.66F92C68E52E92B9.title: "Macaw's Is Split Too Much"
 	task.685AD6DC9D060C7F.title: "3"
 	task.6F130F6F87C499A5.title: "2"
 	task.70BF46A4EDBADBA9.title: "Any #comforts:sleeping_bags"
 	task.7744364F41F35021.title: "1"
 	task.79F89FAE57EA7ADE.title: "Any #fairylights:lights"
+	task.7B3B330737A07171.title: "Welcome to Create!"
 	task.7C0E7AADA12A135A.title: "Any #botanypots:botany_pots"
 	task.7DF28637101D2BA9.title: "Any #c:ingots"
 }
