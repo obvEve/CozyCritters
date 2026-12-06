@@ -24,7 +24,7 @@ This contains a full list of all mods used
 - Comforts
 - Creeper, Spider and Endermen Overhauls
 
-## Automation
+## Automation, Storage and Technology
 - Create
 
 ## Multiplayer
@@ -34,3 +34,5 @@ This contains a full list of all mods used
 - LootR
 
 ## Performance
+
+## Player Experience
