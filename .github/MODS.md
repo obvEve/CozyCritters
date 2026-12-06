@@ -2,10 +2,12 @@
 This contains a full list of all mods used
 
 ## Farming and Foods
-- Farmer's Delight
-- Croptopia
-- Aquaculture 2
-- Crops Love Rain
+| Name | Version | Description |
+|----------|----------|----------|
+| Farmer's Delight | Cell 2   | Cell 3   |
+| Croptopia | Cell 5   | Cell 6   |
+| Aquaculture 2 | Cell 5   | Cell 6   |
+| Crops Love Rain | Cell 5   | Cell 6   |
 
 ## Building
 - Botany Pots
