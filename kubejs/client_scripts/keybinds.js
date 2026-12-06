@@ -25,7 +25,6 @@ KeyBindJSEvents.modify(event => {
     event.addHideKey('key.ponder.ponder')
 
     // remove keybinds that go against the immersion
-    event.addHideKey('key.ftbquests.quest') // hidden for user experience, however it is defaulted to no bind
     event.remove('key.fieldguide.open')
     event.remove('key.fieldguide.scan')
 
@@ -44,7 +43,10 @@ KeyBindJSEvents.modify(event => {
     event.remove('key.loadToolbarActivator')
     event.remove('key.entityculling.toggle')
 
-    // all the ftb quests
+    // although theyre not all unnecessary, these keybinds are hidden to decrease clutter in the keybinds menu
+
+    // ftb quests
+    event.addHideKey('key.ftbquests.quest')
     event.addHideKey('key.ftbquests.cycle_pinned_tracker')
     event.addHideKey('key.ftbquests.gui.zoom_in')
     event.addHideKey('key.ftbquests.gui.zoom_out')
