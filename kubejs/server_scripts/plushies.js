@@ -27,6 +27,12 @@ function getPlushEntity(plush) {
     }
 }
 
+// remove workbench crafting recipe + its associated recipes
+ServerEvents.recipes(event => {
+    event.remove({ output: 'plushie_buddies:workbench' })
+    event.remove({ type: 'plushie_buddies:workbench' })
+})
+
 ServerEvents.loaded(event => {
     const plushies = getAllPlushies()
 
@@ -68,16 +74,13 @@ FieldGuideEvents.entryUnlocked(event => {
     if (!plush)
         return
 
+    if (event.player.persistentData.getBoolean(getPersistentPath(plush)))
+        return;
 
     event.player.give(plush)
+    event.player.persistentData.putBoolean(getPersistentPath(plush), true)
 })
-/*
-if (event.player.persistentData.getBoolean(getPersistentPath(plush)))
-   return
-
-event.player.persistentData.putBoolean(getPersistentPath(plush), true)
 
 function getPersistentPath(plushId) {
-    return `hasAcquired_${plushId}`
+    return `plushieAcquired_${plushId}`
 }
-*/
