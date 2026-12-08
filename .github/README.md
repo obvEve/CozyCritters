@@ -1,8 +1,6 @@
 # Cozy Critters
 This is the official source of Cozy Critters pack and will include custom scripts, configs, bug reporting and suggestions.
 
-A full list of mods can be viewed [here](https://github.com/obvEve/CozyCritters/blob/main/.github/MODS.md)
-
 ## Folder Structure
 - **/config** - Configs that have changed from their **default** value
 - **/defaultconfigs** - Certain mods use this over the **/config** directory, such as FTB Essentials

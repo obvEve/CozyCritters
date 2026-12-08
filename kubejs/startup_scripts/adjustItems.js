@@ -1,22 +1,46 @@
-const durabilityOverrides = {
-    // Make gold have durability between iron and diamond
-    'minecraft:golden_sword': 600,
-    'minecraft:golden_pickaxe': 600,
-    'minecraft:golden_axe': 600,
-    'minecraft:golden_shovel': 600,
-    'minecraft:golden_hoe': 600,
-    'minecraft:golden_spear': 600,
+const itemPropertyOverrides = {
+    // Making gold tools more viable in durability, but still worse than iron, while keeping their speed and enchantability advantages.
+    // The tier increase is handled in the betterharvestlevels config
+    'minecraft:golden_sword': {
+        durability: 200,
+    },
+    'minecraft:golden_pickaxe': {
+        durability: 200,
+    },
+    'minecraft:golden_axe': {
+        durability: 200,
+    },
+    'minecraft:golden_shovel': {
+        durability: 200,
+    },
+    'minecraft:golden_hoe': {
+        durability: 200,
+    },
+    'minecraft:golden_spear': {
+        durability: 200,
+    },
 
-    'minecraft:golden_helmet': 300,
-    'minecraft:golden_chestplate': 400,
-    'minecraft:golden_leggings': 350,
-    'minecraft:golden_boots': 250
+    // unsure on durabilities here
+    'minecraft:golden_helmet': {
+        durability: 135,
+    },
+    'minecraft:golden_chestplate': {
+        durability: 185,
+    },
+    'minecraft:golden_leggings': {
+        durability: 170,
+    },
+    'minecraft:golden_boots': {
+        durability: 150,
+    }
 }
 
 ItemEvents.modification(event => {
-    for (const [item, durability] of Object.entries(durabilityOverrides)) {
+    for (const [item, properties] of Object.entries(itemPropertyOverrides)) {
         event.modify(item, itemModifier => {
-            itemModifier.setMaxDamage(durability)
+            if (properties.durability !== undefined) {
+                itemModifier.setMaxDamage(properties.durability)
+            }
         })
     }
 })
