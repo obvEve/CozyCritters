@@ -1,4 +1,6 @@
 const itemPropertyOverrides = {
+    /*
+    Gold tools and armor could receive a buff? unsure how to make it fit
     // Making gold tools more viable in durability, but still worse than iron, while keeping their speed and enchantability advantages.
     // The tier increase is handled in the betterharvestlevels config
     'minecraft:golden_sword': {
@@ -33,6 +35,7 @@ const itemPropertyOverrides = {
     'minecraft:golden_boots': {
         durability: 150,
     }
+    */
 }
 
 ItemEvents.modification(event => {
