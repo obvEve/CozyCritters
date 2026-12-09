@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_wool_slabs",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_wool_slabs",
+    "fallback": "Vanilla Wool Slabs"
+  },
+  "enabled": true,
+  "filter": {
+    "item_path_contains": "wool_slab"
+  }
+}

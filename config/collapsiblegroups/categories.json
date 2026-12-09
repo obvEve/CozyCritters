@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "custom_categories": {
+    "local:732752f5-7fe8-4101-9b9f-0cff8a64e269": "Create",
+    "local:d6dcdfa4-042b-4fde-b1c7-60e7594ea3df": "Sophisticated"
+  },
+  "source_names": {},
+  "group_categories": {
+    "vanilla_concrete_stairs": "collapsible_groups:vanilla",
+    "vanilla_concrete_slabs": "collapsible_groups:vanilla",
+    "create_toolbox": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
+    "vanilla_signs": "collapsible_groups:vanilla",
+    "vanilla_hanging_signs": "collapsible_groups:vanilla",
+    "vanilla_wool_stairs": "collapsible_groups:vanilla",
+    "vanilla_wool_slabs": "collapsible_groups:vanilla",
+    "vanilla_bundles": "collapsible_groups:vanilla",
+    "vanilla_harness": "collapsible_groups:vanilla",
+    "plushies": "collapsible_groups:generic",
+    "spawn_eggs": "collapsible_groups:generic",
+    "banner_patterns": "collapsible_groups:generic"
+  }
+}

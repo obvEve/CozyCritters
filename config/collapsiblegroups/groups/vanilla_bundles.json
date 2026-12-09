@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_bundles",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_bundles",
+    "fallback": "Vanilla Bundles"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "minecraft:bundles"
+  }
+}

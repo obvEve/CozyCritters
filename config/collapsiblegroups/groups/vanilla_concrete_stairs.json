@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_concrete_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_concrete_stairs",
+    "fallback": "Vanilla Concrete Stairs"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:white_concrete_stairs",
+    "minecraft:yellow_concrete_stairs"
+  ],
+  "filter": {
+    "item_path_contains": "concrete_stairs"
+  }
+}

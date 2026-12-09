@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "spawn_eggs",
+  "name": {
+    "translate": "collapsible_groups.group.spawn_eggs",
+    "fallback": "Spawn Eggs"
+  },
+  "enabled": true,
+  "filter": {
+    "item_path_contains": "spawn_egg"
+  }
+}

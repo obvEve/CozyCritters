@@ -199,6 +199,8 @@
 		""
 		"The &6Food Book&r lets you see all the foods and whether you've eaten them so far."
 	]
+	quest.6DFC0B3DE6367692.quest_desc: ["Some mobs have a plushie associated with them, when scanning the mob you will be given that plush."]
+	quest.6DFC0B3DE6367692.title: "Plushies"
 	quest.6F05A31674428444.title: "Macaw's Holidays"
 	quest.7019328FE555F310.quest_desc: [
 		"Ever wanted Boobs? No? Oh well."
@@ -252,6 +254,7 @@
 	task.5DAA2BC9DA07C36D.title: "Any #cozycritters:macawwindows"
 	task.63D2F16CEFBC4DA3.title: "Any #cozycritters:macawfurnitures"
 	task.685AD6DC9D060C7F.title: "3"
+	task.68AB247E6CCD2D72.title: "Any #cozycritters:plushies"
 	task.6F130F6F87C499A5.title: "2"
 	task.70BF46A4EDBADBA9.title: "Any #comforts:sleeping_bags"
 	task.7744364F41F35021.title: "1"

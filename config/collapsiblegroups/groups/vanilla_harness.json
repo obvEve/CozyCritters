@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_harness",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_harness",
+    "fallback": "Vanilla Harness"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "minecraft:harnesses"
+  }
+}

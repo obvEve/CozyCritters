@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_wool_stairs",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_wool_stairs",
+    "fallback": "Vanilla Wool Stairs"
+  },
+  "enabled": true,
+  "filter": {
+    "item_path_contains": "wool_stairs"
+  }
+}

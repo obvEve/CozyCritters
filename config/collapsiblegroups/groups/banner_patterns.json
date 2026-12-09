@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "banner_patterns",
+  "name": {
+    "translate": "collapsible_groups.group.banner_patterns",
+    "fallback": "Banner Patterns"
+  },
+  "enabled": true,
+  "filter": {
+    "item_path_contains": "banner_pattern"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "create_toolbox",
+  "name": {
+    "translate": "collapsible_groups.group.create_toolbox",
+    "fallback": "Create Toolbox"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:toolboxes"
+  }
+}

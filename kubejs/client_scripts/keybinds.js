@@ -5,6 +5,8 @@
 */
 
 KeyBindJSEvents.modify(event => {
+    event.modifyCategory('chloride.zoom', 'key.categories.gameplay') // move the zoom keybind to the gameplay category
+
     // remove iris keybinds that can be accidentally clicked and cause reloads
     event.remove('iris.keybind.reload')
     event.remove('iris.keybind.toggleShaders')

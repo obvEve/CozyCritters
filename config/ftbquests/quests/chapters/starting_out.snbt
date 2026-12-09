@@ -151,5 +151,16 @@
 			x: 4.5d
 			y: -2.0d
 		}
+		{
+			dependencies: ["5286A942AE4A8C2B"]
+			id: "6DFC0B3DE6367692"
+			tasks: [{
+				id: "68AB247E6CCD2D72"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(cozycritters:plushies)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
 	]
 }

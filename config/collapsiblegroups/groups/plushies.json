@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "plushies",
+  "name": {
+    "translate": "collapsible_groups.group.plushies",
+    "fallback": "Plushies"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "cozycritters:plushies"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_concrete_slabs",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_concrete_slabs",
+    "fallback": "Vanilla Concrete Slabs"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:white_concrete_slab",
+    "minecraft:yellow_concrete_slab"
+  ],
+  "filter": {
+    "item_path_contains": "concrete_slab"
+  }
+}
