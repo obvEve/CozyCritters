@@ -8,9 +8,10 @@ global.disabledOutputRecipes = ['sophisticatedbackpacks:feeding_upgrade',
     'artifacts:everlasting_beef',
     'constructionstick:template_battery',
     'sophisticatedbackpacks:battery_upgrade',
-    'framedblocks:powered_framing_saw'];
+    'framedblocks:powered_framing_saw',
+    'croptopia:knife'];
 
-global.disabledWithReplacement = ['croptopia:tomato', 'croptopia:cabbage', 'croptopia:onion'];
+global.disabledWithReplacement = ['croptopia:tomato', 'croptopia:cabbage', 'croptopia:onion', 'croptopia:knife'];
 
 global.disabledWithReplacement.forEach(element => {
     if (element.includes('croptopia'))

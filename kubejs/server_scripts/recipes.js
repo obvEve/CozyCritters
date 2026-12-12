@@ -38,6 +38,7 @@ function potInteractionRecipe(/** @type {$RecipesKubeEvent} */ event, heldItem, 
 ServerEvents.recipes(event => {
     // Disable certain recipes
     global.disabledOutputRecipes.forEach(recipe => { event.remove({ output: recipe }) })
+    event.replaceInput({ input: 'croptopia:knife' }, 'croptopia:knife', '#c:tools/knife');
 
     // Create
     event.recipes.create.mixing('minecraft:cobblestone', [Fluid.of('minecraft:water', 100), Fluid.of('minecraft:lava', 100)]);
