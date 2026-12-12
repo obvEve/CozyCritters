@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "candle_holders",
+  "name": {
+    "translate": "collapsible_groups.group.candle_holders",
+    "fallback": "Candle Holders"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "supplementaries:candle_holders"
+  }
+}

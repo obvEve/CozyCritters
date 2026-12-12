@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "sleeping_bags",
+  "name": {
+    "translate": "collapsible_groups.group.sleeping_bags",
+    "fallback": "Sleeping Bags"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "comforts:sleeping_bags"
+  }
+}

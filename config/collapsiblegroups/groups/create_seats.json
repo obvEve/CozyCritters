@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "create_seats",
+  "name": {
+    "translate": "collapsible_groups.group.create_seats",
+    "fallback": "Create Seats"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:seats"
+  }
+}

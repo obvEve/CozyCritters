@@ -17,6 +17,12 @@
     "vanilla_harness": "collapsible_groups:vanilla",
     "plushies": "collapsible_groups:generic",
     "spawn_eggs": "collapsible_groups:generic",
-    "banner_patterns": "collapsible_groups:generic"
+    "banner_patterns": "collapsible_groups:generic",
+    "create_seats": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
+    "vanilla_cushions": "collapsible_groups:vanilla",
+    "bunting": "collapsible_groups:generic",
+    "sleeping_bags": "collapsible_groups:generic",
+    "candle_holders": "collapsible_groups:generic",
+    "dye_buckets": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269"
   }
 }

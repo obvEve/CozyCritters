@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "dye_buckets",
+  "name": {
+    "translate": "collapsible_groups.group.dye_buckets",
+    "fallback": "Dye Buckets"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "c:buckets/dye"
+  }
+}
