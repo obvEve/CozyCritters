@@ -79,5 +79,20 @@
 			x: 2.0d
 			y: 0.0d
 		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "voicechat:icons/microphone"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5D9EE06466FCC897"
+			tasks: [{
+				id: "5E47F5A9A1017343"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
 	]
 }

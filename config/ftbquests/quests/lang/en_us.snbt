@@ -30,7 +30,7 @@
 		""
 		"Although there are quests, they are &aoptional&r and are intended to provide you with information. They may provide some additional rewards."
 		""
-		"Quests can be accessed through the Quest Book item, but also through the inventory in the Top Left."
+		"Quests can be accessed through the Quest Book item, but also through the inventory."
 	]
 	quest.085A6BBBE3E35F98.title: "&bWelcome and Quests&r"
 	quest.0AEA5CA57AF6ECAB.quest_desc: [
@@ -175,6 +175,12 @@
 		"{image:cozycritters:textures/quests/aether/aether_portal.png width:100 height:100 align:center click_action:none:}"
 	]
 	quest.56E0655BE9A97C2C.title: "Preparations for The Aether"
+	quest.5D9EE06466FCC897.quest_desc: [
+		"The pack is built with multiplayer in mind."
+		""
+		"You can configure your &bSimple Voice Chat&r settings via the &lP&r key"
+	]
+	quest.5D9EE06466FCC897.title: "Multiplayer"
 	quest.5EDA559F51E519F5.quest_desc: [
 		"You'll want to convert some &#B36E03Logs&r into Andesite Casings. You can do this by stripping some logs and right-clicking them with your Andesite Alloy."
 		""
@@ -252,6 +258,7 @@
 	task.5BD6A5F28BF183A3.title: "Any #cozycritters:macawbridges"
 	task.5C189498548C337E.title: "Any #sophisticatedstorage:base_tier_wooden_storage"
 	task.5DAA2BC9DA07C36D.title: "Any #cozycritters:macawwindows"
+	task.5E47F5A9A1017343.title: "Voice Chat"
 	task.63D2F16CEFBC4DA3.title: "Any #cozycritters:macawfurnitures"
 	task.685AD6DC9D060C7F.title: "3"
 	task.68AB247E6CCD2D72.title: "Any #cozycritters:plushies"

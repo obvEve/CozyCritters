@@ -39,6 +39,7 @@
     "storage_upgrades": "local:d6dcdfa4-042b-4fde-b1c7-60e7594ea3df",
     "postboxes": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
     "table_cloths": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
-    "framed_blocks": "collapsible_groups:generic"
+    "framed_blocks": "collapsible_groups:generic",
+    "vanilla_shelves": "collapsible_groups:vanilla"
   }
 }
