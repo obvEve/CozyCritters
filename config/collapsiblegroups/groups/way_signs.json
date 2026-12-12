@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "way_signs",
+  "name": {
+    "translate": "collapsible_groups.group.way_signs",
+    "fallback": "Way Signs"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "supplementaries:way_signs"
+  }
+}

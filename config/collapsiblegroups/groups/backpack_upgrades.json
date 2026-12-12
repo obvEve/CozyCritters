@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "backpack_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.backpack_upgrades",
+    "fallback": "Backpack Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "sophisticatedbackpacks:upgrade"
+  }
+}

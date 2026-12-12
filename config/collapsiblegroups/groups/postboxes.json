@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "postboxes",
+  "name": {
+    "translate": "collapsible_groups.group.postboxes",
+    "fallback": "Postboxes"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "create:postboxes"
+  }
+}

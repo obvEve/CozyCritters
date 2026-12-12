@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "storage_upgrades",
+  "name": {
+    "translate": "collapsible_groups.group.storage_upgrades",
+    "fallback": "Storage Upgrades"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "sophisticatedstorage:upgrade"
+  }
+}

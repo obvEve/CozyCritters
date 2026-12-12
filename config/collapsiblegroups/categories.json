@@ -2,7 +2,8 @@
   "version": 1,
   "custom_categories": {
     "local:732752f5-7fe8-4101-9b9f-0cff8a64e269": "Create",
-    "local:d6dcdfa4-042b-4fde-b1c7-60e7594ea3df": "Sophisticated"
+    "local:d6dcdfa4-042b-4fde-b1c7-60e7594ea3df": "Sophisticated",
+    "local:530014d1-9755-4351-84b6-f858b984cb82": "Supplementaries"
   },
   "source_names": {},
   "group_categories": {
@@ -20,9 +21,24 @@
     "banner_patterns": "collapsible_groups:generic",
     "create_seats": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
     "vanilla_cushions": "collapsible_groups:vanilla",
-    "bunting": "collapsible_groups:generic",
+    "bunting": "local:530014d1-9755-4351-84b6-f858b984cb82",
     "sleeping_bags": "collapsible_groups:generic",
-    "candle_holders": "collapsible_groups:generic",
-    "dye_buckets": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269"
+    "candle_holders": "local:530014d1-9755-4351-84b6-f858b984cb82",
+    "dye_buckets": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
+    "presents": "local:530014d1-9755-4351-84b6-f858b984cb82",
+    "trapped_presents": "local:530014d1-9755-4351-84b6-f858b984cb82",
+    "flags": "local:530014d1-9755-4351-84b6-f858b984cb82",
+    "awnings": "local:530014d1-9755-4351-84b6-f858b984cb82",
+    "way_signs": "local:530014d1-9755-4351-84b6-f858b984cb82",
+    "bamboo_spikes": "local:530014d1-9755-4351-84b6-f858b984cb82",
+    "goat_horns": "collapsible_groups:vanilla",
+    "placard": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
+    "decals": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
+    "macaw_s_pumpkins": "collapsible_groups:macawsseries",
+    "backpack_upgrades": "local:d6dcdfa4-042b-4fde-b1c7-60e7594ea3df",
+    "storage_upgrades": "local:d6dcdfa4-042b-4fde-b1c7-60e7594ea3df",
+    "postboxes": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
+    "table_cloths": "local:732752f5-7fe8-4101-9b9f-0cff8a64e269",
+    "framed_blocks": "collapsible_groups:generic"
   }
 }

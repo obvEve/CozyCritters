@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "framed_blocks",
+  "name": {
+    "translate": "collapsible_groups.group.framed_blocks",
+    "fallback": "Framed Blocks"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "cozycritters:framedblocks/blocks"
+  }
+}

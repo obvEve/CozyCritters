@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "presents",
+  "name": {
+    "translate": "collapsible_groups.group.presents",
+    "fallback": "Presents"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "supplementaries:presents"
+  }
+}

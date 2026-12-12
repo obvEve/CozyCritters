@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "goat_horns",
+  "name": {
+    "translate": "collapsible_groups.group.goat_horns",
+    "fallback": "Goat Horns"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "goat_horn"
+  }
+}

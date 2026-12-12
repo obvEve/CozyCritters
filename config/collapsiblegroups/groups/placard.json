@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "placard",
+  "name": {
+    "translate": "collapsible_groups.group.placard",
+    "fallback": "Placard"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "createdeco:placards"
+  }
+}

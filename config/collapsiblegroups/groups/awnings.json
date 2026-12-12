@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "awnings",
+  "name": {
+    "translate": "collapsible_groups.group.awnings",
+    "fallback": "Awnings"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "tag": "supplementaries:awnings"
+  }
+}

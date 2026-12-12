@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "decals",
+  "name": {
+    "translate": "collapsible_groups.group.decals",
+    "fallback": "Decals"
+  },
+  "enabled": true,
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "namespace": "createdeco"
+      },
+      {
+        "item_path_contains": "decal"
+      }
+    ]
+  }
+}
