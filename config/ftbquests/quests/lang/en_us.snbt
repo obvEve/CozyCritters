@@ -18,6 +18,7 @@
 	image.7A5C87188CF55151.title: "Discord"
 	quest.0241AD5A93EDC04B.quest_desc: ["The &6Encased Fan&r can be used for a variety of things, such as &cBulk Smelting&r, &cColoring&r and much more!"]
 	quest.0301C48181C56C32.quest_desc: ["Shulker Boxes allows you to easily move around lots of items"]
+	quest.0301C48181C56C32.title: "Shulker Boxes"
 	quest.03E7ADFD5F6A5F88.quest_desc: [
 		"Framed Blocks is a very nice mod for building and allows you to turn pretty much all blocks into slabs, stairs etc."
 		""
@@ -41,6 +42,7 @@
 	]
 	quest.0AEA5CA57AF6ECAB.title: "Farming Life Begins"
 	quest.0D83DA5FA5056AB0.quest_desc: ["The Bundle allows you to store up to a total of a stack of items"]
+	quest.0D83DA5FA5056AB0.title: "Bundles"
 	quest.0E2AE23521A8364E.quest_desc: ["It's not Minecraft without chopping down your first tree!"]
 	quest.0E2AE23521A8364E.title: "Gather Wood"
 	quest.0EB62FAFB509BAFD.quest_desc: [
@@ -137,8 +139,6 @@
 		"&7Botany Pots&r is a simple mod, allowing you to have a plot of farmland in a block."
 		""
 		"The base version requires you to manually harvest."
-		""
-		"The hopper version allows automatic harvesting."
 		""
 		"Andd the waxed version will simply show the crop in its fully grown state, without being farmable."
 	]
