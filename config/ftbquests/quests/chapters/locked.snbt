@@ -180,21 +180,29 @@
 			y: -4.5d
 		}
 		{
-			id: "66F89189FDD2E676"
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "1E5679D32D70247A"
 			tasks: [
 				{
-					id: "394AC7A59C5ECC2D"
-					item: { count: 1, id: "camerapture:camera" }
+					id: "6DAD11C6E18C9841"
+					item: { count: 1, id: "exposure:camera" }
 					type: "item"
 				}
 				{
-					id: "4E32CB6E4E94938E"
-					item: { count: 1, id: "camerapture:album" }
+					id: "6F529CDFF1C56C9E"
+					item: { count: 1, id: "exposure:black_and_white_film" }
+					type: "item"
+				}
+				{
+					id: "5C6DC421231C3D4B"
+					item: { count: 1, id: "exposure:lightroom" }
 					type: "item"
 				}
 			]
 			x: -6.5d
-			y: 0.0d
+			y: -1.5d
 		}
 	]
 }

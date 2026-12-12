@@ -64,6 +64,16 @@
 		""
 		"With these, you can choose limited-time bounties to collect and receive a reward."
 	]
+	quest.1E5679D32D70247A.quest_desc: [
+		"Exposure adds the ability to take photos with a camera."
+		""
+		"You can shift right click while holding it to bring up the menu."
+		""
+		"Put in your film and you're ready to take photos!"
+		""
+		"To develop these films, you must combine them with water and then put it in a Lightroom"
+	]
+	quest.1E5679D32D70247A.title: "Exposure"
 	quest.214D1B15430ADCA2.title: "Macaw's Doors"
 	quest.2994B815B659FA44.title: "Buzzier Bees"
 	quest.2A2FCF2BE230485E.title: "Macaw's Trapdoors"
@@ -183,7 +193,6 @@
 	]
 	quest.638FA04380A74215.title: "Macaw's Bridges"
 	quest.66BF0D0861A0295A.quest_desc: ["When exploring, a &bSleeping Bag&r is a must. With these, you'll be able to bring a bed with you that doesn't reset your spawnpoint."]
-	quest.66F89189FDD2E676.quest_desc: ["Take photos with the camera, and save them in your album! Can even be placed down."]
 	quest.69237D1E88EC307D.quest_desc: ["You're gonna want to smell all those metals you find."]
 	quest.6CCF2F8D9A1FE585.quest_desc: [
 		"&6Spice of Life&r rewards you with hearts when you eat a variety of foods. "
