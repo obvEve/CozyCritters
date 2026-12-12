@@ -154,11 +154,18 @@
 		}
 		{
 			id: "55A8E33B059F2849"
-			tasks: [{
-				id: "79F89FAE57EA7ADE"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(fairylights:lights)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "79F89FAE57EA7ADE"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(fairylights:lights)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "0D1D446015D5BCD2"
+					item: { count: 1, id: "fairylights:hanging_lights" }
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 0.0d
 		}

@@ -25,11 +25,18 @@
 		{
 			dependencies: ["46935628D94C993F"]
 			id: "1956BA33D413F3EB"
-			tasks: [{
-				id: "4390183D1107C1E2"
-				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(sophisticatedstorage:all_storage)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4390183D1107C1E2"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(sophisticatedstorage:all_storage)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "5C189498548C337E"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(sophisticatedstorage:base_tier_wooden_storage)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
 			x: -1.5d
 			y: -2.0d
 		}
@@ -53,32 +60,14 @@
 		}
 		{
 			dependencies: ["46935628D94C993F"]
-			id: "4C956F8F630A8BDA"
-			tasks: [
-				{
-					id: "3F3117121C1F9FDD"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(functionalstorage:drawer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-				{
-					id: "1A0F581767FC8EB1"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(functionalstorage:fluid_drawer)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-			]
-			x: 1.5d
-			y: -2.0d
-		}
-		{
-			dependencies: ["46935628D94C993F"]
 			id: "7B61B6507F820511"
 			tasks: [{
 				id: "38955BA098E1A6C6"
 				item: { components: { "sophisticatedcore:number_of_inventory_slots": 27, "sophisticatedcore:number_of_upgrade_slots": 1 }, count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -1.0d
+			x: 1.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["46935628D94C993F"]
@@ -89,6 +78,30 @@
 				type: "item"
 			}]
 			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2117F4B8D6419D63"
+				"46935628D94C993F"
+			]
+			id: "0301C48181C56C32"
+			tasks: [{
+				id: "0BE67FE0C99F372D"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:shulker_boxes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "0D83DA5FA5056AB0"
+			tasks: [{
+				id: "59AB4C592CF0A96F"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:bundles)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.5d
 			y: 2.0d
 		}
 	]
