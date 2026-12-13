@@ -1,0 +1,13 @@
+{
+    "content": {
+        "diamond": {
+            "type": "item",
+            "content": "minecraft:diamond",
+            "amount": {
+                "min": 1,
+                "max": 4
+            },
+            "unitWorth": 1000
+        }
+    }
+}

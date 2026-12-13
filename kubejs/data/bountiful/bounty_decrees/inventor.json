@@ -1,0 +1,10 @@
+{
+    "objectives": [
+        "create_objs",
+        "create_both"
+    ],
+    "rewards": [
+        "create_rews",
+        "create_both"
+    ]
+}
