@@ -355,7 +355,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1CB110D8DBCBD76C"
-					table_id: 289502377504733997L
+					table_id: 6524609498216438545L
 					type: "choice"
 				}
 			]
@@ -530,6 +530,10 @@
 			y: 6.5d
 		}
 		{
+			dependencies: [
+				"17A21221DD547C50"
+				"6791BEB4F20B0EBF"
+			]
 			id: "2AFA1E62C9F30CCD"
 			tasks: [
 				{
@@ -546,6 +550,134 @@
 			]
 			x: 13.5d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3947016999FDE165"
+				"696EF010B599848A"
+			]
+			id: "47AE8072A7C2DF58"
+			rewards: [{
+				count: 32
+				id: "2DCFFE1ABAF01FB1"
+				item: {
+					count: 1
+					id: "create:experience_nugget"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 128L
+					id: "470C6E7C0FA98BE2"
+					item: { count: 1, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "2FC98D439BDB4038"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["274E2029460AC91E"]
+			id: "6791BEB4F20B0EBF"
+			rewards: [{
+				count: 4
+				id: "6A20E64DEB33098B"
+				item: {
+					count: 1
+					id: "create:experience_block"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "098D3B47465509EB"
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0F11F75B603C93EB"
+					item: { count: 1, id: "create:blaze_burner" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"59AA1C7A48BDF558"
+				"3BFF542854899B76"
+			]
+			id: "0BB491AA4167D220"
+			tasks: [{
+				id: "058ECF397B64914C"
+				item: { count: 1, id: "create:clutch" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["59AA1C7A48BDF558"]
+			id: "0F9091CE1F4CC5D6"
+			rewards: [{
+				count: 4
+				id: "6906186DC56F3DEA"
+				item: {
+					count: 1
+					id: "create:experience_nugget"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "34D721F9ABB9F5D4"
+				item: { count: 1, id: "create:redstone_link" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3FF3A5B0FF7D9F3A"
+				"59AA1C7A48BDF558"
+			]
+			id: "3EF6FA12E6923B0D"
+			rewards: [{
+				count: 4
+				id: "20AA1D20BDC66AED"
+				item: {
+					count: 1
+					id: "create:experience_nugget"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4AAF746024F1AF0F"
+				item: { count: 1, id: "create:gearshift" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			id: "1397530E9C302B13"
+			tasks: [{
+				id: "59D6401605AE151D"
+				item: { count: 1, id: "create:chute" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
 		}
 	]
 }
