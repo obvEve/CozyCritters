@@ -584,7 +584,6 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["274E2029460AC91E"]
 			id: "6791BEB4F20B0EBF"
 			rewards: [{
 				count: 4

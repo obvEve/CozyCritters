@@ -37,7 +37,6 @@
 		"Quests can be accessed through the Quest Book item, but also through the inventory."
 	]
 	quest.085A6BBBE3E35F98.title: "&bWelcome and Quests&r"
-	quest.08C4F0461A826F76.title: "Framed Blocks"
 	quest.0AEA5CA57AF6ECAB.quest_desc: [
 		"The beginning of your farming life starts with a home and of course your trusty hoe."
 		""
@@ -155,12 +154,6 @@
 	quest.3BFF542854899B76.title: "Your Cheapest Mover"
 	quest.3EF6FA12E6923B0D.quest_desc: ["Changes the way of rotation when redstone signal, quite simple."]
 	quest.3EF6FA12E6923B0D.title: "Shifting Gears"
-	quest.3F2CE2876E54EAEA.quest_desc: [
-		"I'll work on having this be less... ugly for macaws in the future."
-		""
-		"Right now, I'm sort of unsure how I wanna proceed with that."
-	]
-	quest.3F2CE2876E54EAEA.title: "Macaw's Is Split Too Much"
 	quest.3FA93FE8174EFD27.quest_desc: [
 		"Belts are one of the best things for moving power, items, or, YOU!!!"
 		"Their easy enough to get, just kelp, make a kelp farm please. It doesnt have to be much yet, just make an 8x8 cube or smth in a river or ocean near you but you will need alot."
