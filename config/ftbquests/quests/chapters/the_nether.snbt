@@ -10,20 +10,5 @@
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
-	quests: [{
-		id: "274E2029460AC91E"
-		rewards: [{
-			exclude_from_claim_all: true
-			id: "43AD65F1C8EEDBE8"
-			table_id: 2538654190645059552L
-			type: "loot"
-		}]
-		tasks: [{
-			dimension: "minecraft:the_nether"
-			id: "1180D1C80E6786E6"
-			type: "dimension"
-		}]
-		x: 0.0d
-		y: 0.0d
-	}]
+	quests: [ ]
 }
