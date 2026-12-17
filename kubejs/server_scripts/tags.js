@@ -22,7 +22,8 @@ ServerEvents.tags('item', event => {
     event.add(global.packIdentifier + ':framedblocks/tools', framedTools)
     event.add(global.packIdentifier + ':framedblocks/blocks', framedBlocks.filter(id => !framedTools.includes(id)))
 
-    global.disabledWithReplacement.forEach(element => {
-        event.removeAllTagsFrom(element)
-    });
+    for (const [toReplace, replacement] of Object.entries(global.disableWithReplacement))
+    {
+        event.removeAllTagsFrom(toReplace)
+    }
 })

@@ -1,10 +1,15 @@
 /*
     This script is used to modify, hide or remove keybinds for the client.
-    This currently uses KeybindJS addon, however it would be possible to do so without, this method is simply easier to maintain to begin with
-    In the future, likely will be changed to the non addon method
+    This currently uses KeybindJS addon since it allows removing/hiding.
+
+    This does not allow mouse inputs easily.
+    Please use the $Type, KeybindUtil.getKeyMapping().defaultKey =
 */
 
 KeyBindJSEvents.modify(event => {
+    const $Type = Java.loadClass("com.mojang.blaze3d.platform.InputConstants$Type") // needed for mouse key setting
+    const MiddleMouseButton = $Type.MOUSE.getOrCreate(GLFW.GLFW_MOUSE_BUTTON_MIDDLE)
+
     event.modifyCategory('chloride.zoom', 'key.categories.gameplay') // move the zoom keybind to the gameplay category
 
     // remove iris keybinds that can be accidentally clicked and cause reloads
@@ -12,30 +17,35 @@ KeyBindJSEvents.modify(event => {
     event.remove('iris.keybind.toggleShaders')
 
     // hide the inventory sort key and set its default
-    event.modifyKey('key.inventorytweak.sort_inventory_key', GLFW.GLFW_MOUSE_BUTTON_MIDDLE)
+    const inventoryTweakSort = KeyBindUtil.getKeyMapping('key.inventorytweak.sort_inventory_key')
+    inventoryTweakSort.defaultKey = MiddleMouseButton
+    inventoryTweakSort.setKey(MiddleMouseButton)
     event.addHideKey('key.inventorytweak.sort_inventory_key')
 
     // default options of hand to R
     // should be used for doing things with currently held item
     event.modifyKey('create.keyinfo.rotate_menu', GLFW.GLFW_KEY_R)
     event.modifyKey('key.constructionstick.open_gui', GLFW.GLFW_KEY_R)
+    event.modifyKey('key.exposure.camera_controls', GLFW.GLFW_KEY_R)
 
     // other default keybinds
     event.modifyKey('key.voice_chat', GLFW.GLFW_KEY_P)
 
     // hide keybinds that are useful but aren't necessary to change
     event.addHideKey('key.ponder.ponder')
+    event.addHideKey('key.libtooltips.expand')
 
-    // remove keybinds that go against the immersion
+    // remove keybinds that go against the immersion or are not necessary for gameplay
     event.remove('key.fieldguide.open')
     event.remove('key.fieldguide.scan')
 
-    // remove keybinds that aren't necessary for playing
+    event.remove('key.sophisticatedtab.openSettings')
+    event.remove('key.sophisticatedtab.toggleSettingsTab')
+
+    event.remove('rechiseled.keys.open_chisel')
     event.remove('key.modernfix.config')
     event.remove('placebo.toggleTrails')
     event.remove('placebo.toggleWings')
-    event.remove('key.ftbfiltersystem.get_or_filter_hotbar')
-    event.remove('key.ftbfiltersystem.get_or_filter_inv')
     event.remove('key.kubejs.kubedex')
     event.remove('iris.keybind.wireframe')
     event.remove('framedblocks.key.update_cull')
@@ -44,11 +54,12 @@ KeyBindJSEvents.modify(event => {
     event.remove('key.saveToolbarActivator')
     event.remove('key.loadToolbarActivator')
     event.remove('key.entityculling.toggle')
+    event.remove('key.ftbfiltersystem.get_or_filter_hotbar')
+    event.remove('key.ftbfiltersystem.get_or_filter_inv')
 
     // although theyre not all unnecessary, these keybinds are hidden to decrease clutter in the keybinds menu
-
     // ftb quests
-    event.addHideKey('key.ftbquests.quest')
+    event.addHideKey('key.ftbquests.quests')
     event.addHideKey('key.ftbquests.cycle_pinned_tracker')
     event.addHideKey('key.ftbquests.gui.zoom_in')
     event.addHideKey('key.ftbquests.gui.zoom_out')
@@ -123,4 +134,7 @@ KeyBindJSEvents.modify(event => {
     event.addHideKey('key.jei.nextCategory')
     event.addHideKey('key.jei.closeRecipeGui')
     event.addHideKey('key.jei.copy.recipe.id')
+    event.addHideKey('key.jei.cheatOneItemToInventory')
+    event.addHideKey('key.jei.cheatItemStackToInventory')
+    event.addHideKey('key.jei.toggleHideIngredientsWhenNotSearching')
 })

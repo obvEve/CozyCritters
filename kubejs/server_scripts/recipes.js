@@ -1,13 +1,13 @@
 /* 
  * ServerEvents.recipes(callback) is a function that accepts another function,
- * called the "callback", as a parameter. The callback gets run when the 
+ * called the 'callback', as a parameter. The callback gets run when the 
  * server is working on recipes, and then we can make our own changes.
- * When the callback runs, it is also known as the event "firing". 
+ * When the callback runs, it is also known as the event 'firing'. 
  * Refer to https://kubejs.com/wiki/tutorials/recipes
 */
 
 // [output, dye, ingredient]
-const bunkDying = [
+const bulkDying = [
     ['biomesoplenty:black_sand', '#c:dyes/black', '#minecraft:sand'],
     ['biomesoplenty:orange_sand', '#c:dyes/orange', '#minecraft:sand'],
     ['biomesoplenty:white_sand', '#c:dyes/white', '#minecraft:sand'],
@@ -34,11 +34,33 @@ function potInteractionRecipe(/** @type {$RecipesKubeEvent} */ event, heldItem, 
     })
 }
 
-// Listen for the "recipes" server event.
+function delightCutting(/** @type {$RecipesKubeEvent} */ event, input, tool, result) {
+    const isTagInput = input.includes('#')
+    const isTagTool = tool.includes('#')
+
+    event.custom({
+        type: 'farmersdelight:cutting',
+        ingredients: [
+            isTagInput
+                ? { tag: input.substring(1) }
+                : { item: input }
+        ],
+        tool: isTagTool ? { tag: tool.substring(1) } : { item: tool },
+        result: result
+    })
+}
+
+// Listen for the 'recipes' server event.
 ServerEvents.recipes(event => {
     // Disable certain recipes
-    global.disabledOutputRecipes.forEach(recipe => { event.remove({ output: recipe }) })
+    global.disabledItems.forEach(recipe => { event.remove({ output: recipe }) })
     event.replaceInput({ input: 'croptopia:knife' }, 'croptopia:knife', '#c:tools/knife');
+
+    for (const [toReplace, replacement] of Object.entries(global.disableWithReplacement))
+    {
+        event.replaceInput('*', toReplace, replacement)
+        event.replaceOutput('*', toReplace, replacement)
+    }
 
     // Create
     event.recipes.create.mixing('minecraft:cobblestone', [Fluid.of('minecraft:water', 100), Fluid.of('minecraft:lava', 100)]);
@@ -48,8 +70,12 @@ ServerEvents.recipes(event => {
     event.recipes.create.mixing('create:scoria', [Fluid.of('create:chocolate', 100), Fluid.of('minecraft:lava', 100)]);
     event.recipes.create.mixing('create:limestone', [Fluid.of('create:honey', 100), Fluid.of('minecraft:lava', 100)]);
 
+    // Farmers Delight:
+    delightCutting(event, 'farmersdelight:cabbage_leaf', '#c:tools/knife', [ { 'item': { 'id': 'farmersdelight:cabbage_seeds' } }, { 'chance': 0.5, 'item': { 'id': 'farmersdelight:cabbage_seeds' } }])
+    delightCutting(event, 'farmersdelight:tomato', '#c:tools/knife', [ { 'item': { 'id': 'farmersdelight:tomato_seeds' } }, { 'chance': 0.5, 'item': { 'id': 'farmersdelight:tomato_seeds' } }])
+
     // Create - Bulk Dying
-    bunkDying.forEach(([output, dye, ingredient]) => {
+    bulkDying.forEach(([output, dye, ingredient]) => {
         event.shaped(Item.of(output, 8), 
         [
             'AAA',
