@@ -60,6 +60,7 @@ ServerEvents.recipes(event => {
     {
         event.replaceInput('*', toReplace, replacement)
         event.replaceOutput('*', toReplace, replacement)
+        event.shapeless(replacement, toReplace)
     }
 
     // Create
