@@ -1,6 +1,7 @@
 global.packIdentifier = 'cozycritters';
 
-global.disabledItems = ['sophisticatedbackpacks:feeding_upgrade',
+global.disabledItems = [
+    'sophisticatedbackpacks:feeding_upgrade',
     'sophisticatedbackpacks:advanced_feeding_upgrade',
     'sophisticatedstorage:feeding_upgrade',
     'sophisticatedstorage:advanced_feeding_upgrade',
@@ -9,22 +10,17 @@ global.disabledItems = ['sophisticatedbackpacks:feeding_upgrade',
     'constructionstick:template_battery',
     'sophisticatedbackpacks:battery_upgrade',
     'framedblocks:powered_framing_saw',
-    'croptopia:knife'];
+    'croptopia:knife',
+];
 
 global.disableWithReplacement = {
     'croptopia:tomato': 'farmersdelight:tomato',
     'croptopia:cabbage': 'farmersdelight:cabbage',
     'croptopia:onion': 'farmersdelight:onion',
     'croptopia:tomato_seed': 'farmersdelight:tomato_seeds',
-    'croptopia:cabbage_seed': 'farmersdelight:cabbage_seeds',
+    'croptopia:cabbage_seed': 'farmersdelight:cabbage_seeds'
 }
 
-/*
-global.disabledWithReplacement.forEach(element => {
-    if (element.includes('croptopia'))
-        global.disabledWithReplacement.push(element + "_seed")
-});
-*/
 // Vanilla Backport is annoying to get full item list of, so instead we generate it, log it and then just copy paste it lmao
 // Ingredient.of('%vanillabackport:vanilla_backport').itemIds.forEach(id => batch.push(id))
 // console.log(JsonUtils.toString(batch))

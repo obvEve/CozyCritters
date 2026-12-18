@@ -204,5 +204,15 @@
 			x: -6.5d
 			y: -1.5d
 		}
+		{
+			id: "48797B693E8B3493"
+			tasks: [{
+				id: "7C3B9D09EF5F4337"
+				item: { count: 1, id: "crittersandcompanions:grappling_hook" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.5d
+		}
 	]
 }

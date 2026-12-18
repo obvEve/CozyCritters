@@ -28,6 +28,10 @@ KeyBindJSEvents.modify(event => {
     event.modifyKey('key.constructionstick.open_gui', GLFW.GLFW_KEY_R)
     event.modifyKey('key.exposure.camera_controls', GLFW.GLFW_KEY_R)
 
+    // we dont want the figura default keybinds
+    event.modifyKey('figura.config.popup_button', GLFW.GLFW_KEY_UNKNOWN)
+    event.modifyKey('figura.config.action_wheel_button', GLFW.GLFW_KEY_UNKNOWN)
+
     // other default keybinds
     event.modifyKey('key.voice_chat', GLFW.GLFW_KEY_P)
 
