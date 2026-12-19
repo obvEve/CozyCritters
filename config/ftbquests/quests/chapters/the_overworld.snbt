@@ -1,4 +1,5 @@
 {
+	always_invisible: true
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "the_overworld"
@@ -10,5 +11,38 @@
 	images: [ ]
 	order_index: 1
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			id: "44CA12D7F0AEA3BE"
+			tasks: [{
+				id: "3CF0F1E5F1859B39"
+				item: { count: 1, id: "minecraft:grass_block" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44CA12D7F0AEA3BE"]
+			id: "6A44090F9A04A0B5"
+			tasks: [{
+				id: "63B3E2105F31F598"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["44CA12D7F0AEA3BE"]
+			id: "030B138A983501D6"
+			tasks: [{
+				id: "12B1BF69E79D723C"
+				item: { count: 1, id: "minecraft:stone" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+	]
 }
