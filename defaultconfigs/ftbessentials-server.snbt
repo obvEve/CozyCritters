@@ -19,7 +19,7 @@
 
         home: {
             warmup: 5
-            cooldown: 1800 # 30 minutes
+            cooldown: 1800
         }
 
         playerspawn: {
@@ -34,7 +34,7 @@
 
         rtp: {
             warmup: 5
-            cooldown: 1800 # 30 minutes
+            cooldown: 1800
         }
     }
 }
